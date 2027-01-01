@@ -65,6 +65,10 @@ Start a new Claude Code session and type `/visual-review`, or describe the task 
 
 Zip the folder of one skill, then upload it from the Skills section of the Claude settings.
 
+## License
+
+[MIT](LICENSE)
+
 ## Author
 
 [Pascal Nague](https://github.com/MrNague)
